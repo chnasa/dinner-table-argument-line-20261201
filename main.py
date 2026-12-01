@@ -3,12 +3,12 @@
 
 Writes one unpopular food opinion to /output/entry.txt (falling back to
 ./output/entry.txt when /output is not writable), with no trailing newline.
-Python standard library only.
+Python standard library only. Fix R2: fresh take, sharper final payoff.
 """
 
 import os
 
-LINE = "Cereal tastes better dry from the box; milk just turns it into soggy cardboard."
+LINE = "A burger tastes better without the bun; the bread is just a napkin you eat."
 
 
 def main():
